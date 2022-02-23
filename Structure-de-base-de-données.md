@@ -1,5 +1,3 @@
-# Base de données
-
 ## User
 
 | Id | LastName | FirstName | BirthDate | Gender | Description | Formation |
