@@ -1,6 +1,6 @@
 ## User
 
-| Id | FirstName | BirthDate | Gender | Description | Formation |
+| Id | Name | BirthDate | Gender | Description | Formation |
 |:--:|:---------:|:---------:|:------:|:-----------:|:---------:|
 |    |           |           |        |             |           |
 
