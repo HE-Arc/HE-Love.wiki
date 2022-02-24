@@ -29,7 +29,7 @@ Relations multiples
 
 ## Gender (a populer nous-même)
 
-| Id  | Description |
+| Id  | name |
 |:---:|:-----------:|
 |  1  |    Homme    |
 |  2  |    Femme    |
