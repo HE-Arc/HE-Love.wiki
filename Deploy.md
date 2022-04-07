@@ -4,11 +4,11 @@ Suite à toutes les mésaventures que nous avons rencontrés lors du déploiemen
 
 Dans le cas où vous souhaiteriez plus de détails : 
 
-https://channels.readthedocs.io/en/stable/deploying.html
-ou encore
-https://www.youtube.com/watch?v=14zdpWW6eqw
-si ce dernier lien n'existe plus, prenez cette alternative
-https://www.youtube.com/watch?v=dQw4w9WgXcQ
+https://channels.readthedocs.io/en/stable/deploying.html </br>
+ou encore </br>
+https://www.youtube.com/watch?v=14zdpWW6eqw </br>
+si ce dernier lien n'existe plus, prenez cette alternative </br>
+https://www.youtube.com/watch?v=dQw4w9WgXcQ </br>
 
 ## Channels
 
