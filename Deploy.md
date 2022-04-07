@@ -14,11 +14,13 @@ https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 Pour que les websockets fonctionnent sur HTTPS, il est nécessaire d'utiliser un autre service que uWSGI mis en place sur le serveur. Il est nécessaire d'utilser **daphne** ainsi que **redis**.
 
+### Installations
 ```bash
 sudo apt-get install daphne
 sudo apt-get install redis
 ```  
 
+### NGINX
 Le fichier NGINX doit être modifié de la manière suivante: 
 
 ```txt
@@ -89,7 +91,7 @@ server {
 }
 
 ```
-
+### Services
 Une fois que ces modifications ont été effectuées, il faut encore lancer redis et daphne sur le serveur.
 
 ```bash
