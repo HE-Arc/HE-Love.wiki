@@ -1,6 +1,6 @@
 ## Déploiement des channels
 
-Suite à toutes les mésaventures que nous avons rencontrés lors du déploiement de notre application (notamment pour la partie des channels et des websockets), nous avons décidé de vous expliqué comment nous avons réussi à l'effectuer tout en rendant fonctionnel les chats.
+Suite à toutes les mésaventures que nous avons rencontrés lors du déploiement de notre application (notamment pour la partie des channels et des websockets), nous avons décidé de vous expliquer comment nous avons réussi à l'effectuer tout en rendant fonctionnel les chats.
 
 Dans le cas où vous souhaiteriez plus de détails : 
 
