@@ -94,6 +94,8 @@ server {
 ### Services
 Une fois que ces modifications ont été effectuées, il faut encore lancer redis et daphne sur le serveur.
 
+**ATTENTION !! Ces commandes sont à exécuter en étant dans l'environnement virtuel ET dans le même dossier que le fichier "manage.py"**
+
 ```bash
 screen -m -d -S daphne daphne -p 8001 He_Love.asgi:application
 screen -m -d -S redis redis-server
